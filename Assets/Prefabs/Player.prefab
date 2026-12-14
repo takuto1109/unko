@@ -138,10 +138,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   moveAction: {fileID: -1680190386980627800, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   jumpActionRef: {fileID: -2099379676528639254, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  moveSpeed: 5
+  moveSpeed: 20
   boostDuration: 2
   boostMultiplier: 1
-  jumpPower: 5
+  jumpPower: 3
   rotationSmoothTime: 0.12
   minGravity: 2
   maxGravity: 10
@@ -428,7 +428,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0.5, z: 0}
-  m_LocalScale: {x: 2, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2380565273267570457}
@@ -617,7 +617,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 73e160e1d80f0684c824d8810971f1f5, type: 3}
       propertyPath: m_LocalScale.y
-      value: 149.07
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 73e160e1d80f0684c824d8810971f1f5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -625,7 +625,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 73e160e1d80f0684c824d8810971f1f5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -137.28
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 73e160e1d80f0684c824d8810971f1f5, type: 3}
       propertyPath: m_LocalPosition.z
